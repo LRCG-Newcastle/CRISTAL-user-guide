@@ -346,7 +346,7 @@ g. Enter any clinically relevant information into the **Notes** field.
 
 h. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
-###### Example: germline missense variant of uncertain significance in the BRCA2 gene
+###### Example: missense variant in the *KRAS* gene
 
 ![Screenshot of somatic oncogenic missense variant in the KRAS gene](screenshots/patient-abnormality-mutation-KRAS.png)
 
@@ -359,6 +359,8 @@ h. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 ##### *PLOIDY SHIFT*
 
+> This section describes the process for entering data for cases with gains or losses of multiple chromosomes. If between one and four chromosomes have been gained or lost, do not use **Ploidy shift**; instead enter each one as a separate gain or loss. See the **Copy Number Alteration** section for details on how to enter gains or losses of single chromosomes.
+>
 > Ploidy shift is a change from the expected number of 46 chromosomes. Select **Ploidy shift** if the reported number of chromosomes fits into one of the following categories:
 >
 >    *High hyperdiploid* = 51-64 chromosomes
@@ -366,8 +368,7 @@ h. Click **OK** to save or **Cancel** to close the dialog box without saving.
 >    *Low hypodiploid* = 30-39 chromosomes
 >
 >    *Near haploid* = 24-29 chromosomes
->
-> If between one and four chromosomes have been gained or lost, do not use **Ploidy shift**; instead enter each one as a separate gain or loss. See the **Copy Number Alteration** section for details on how to enter gains or losses of single chromosomes.
+
 
 a. Select the type of ploidy shift from the drop-down list. See information box above for details.
 
