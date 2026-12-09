@@ -395,8 +395,6 @@ g. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 ##### *STRUCTURAL ABNORMALITY*
 
-> This section describes the process for entering data on structural abnormalities.
->
 > This category includes complex rearrangements such as *chromothripsis*, *chromoanasynthesis* and *chromoplexy* (involving multiple breakpoints on a single chromosome), as well as simple rearrangements such as *intrachromosomal rearrangement* (involving a single breakpoint on one chromosome) and *chromosomal translocation* (involving 2 (or sometimes 3) breakpoints that doesn't result in a gene fusion.
 >
 > For cases in which a chromosomal translocation does result in a gene fusion or gene rearrangement, see the **Gene Fusion** section for guidance.
