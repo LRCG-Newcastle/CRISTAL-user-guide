@@ -401,9 +401,12 @@ g. Click **OK** to save or **Cancel** to close the dialog box without saving.
 >
 > This section demonstrates data entry for a simple structural abnormality. See the Troubleshooting guide for information on how to enter more complex cases.
 
-SCREENSHOT HERE
 
-LINK HERE
+
+
+![Screenshot of chromosomal translocation](screenshots/patient-abnormality-structural-translocation.png)
+
+[Return to top of section](#add-and-edit-genetic-data)
 
 ##### *PROFILE*
 
