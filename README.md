@@ -473,7 +473,7 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 > **TAB OVERVIEW**
 >
 > 
-![Screenshot of Techniques tab - no data](screenshots/techniques-tab-overview.png)
+![Screenshot of Techniques tab - no data](screenshots/measurements-tab-overview.png)
 
 -------------------------------------------------------------
 
