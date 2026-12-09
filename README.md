@@ -397,11 +397,29 @@ g. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 > This section describes the process for entering data on structural abnormalities.
 >
-> This category includes complex rearrangements such as *chromothripsis*, *chromoanasynthesis* and *chromoplexy* (involving multiple breakpoints on a single chromosome), as well as simple rearrangements such as *intrachromosomal rearrangement* (involving a single breakpoint on one chromosome) and *chromosomal translocation* (involving 2 (or sometimes 3) breakpoints, e.g. [insert an example that shouldn't be entered as a gene fusion]).
+> This category includes complex rearrangements such as *chromothripsis*, *chromoanasynthesis* and *chromoplexy* (involving multiple breakpoints on a single chromosome), as well as simple rearrangements such as *intrachromosomal rearrangement* (involving a single breakpoint on one chromosome) and *chromosomal translocation* (involving 2 (or sometimes 3) breakpoints that doesn't result in a gene fusion.
+>
+> For cases in which a chromosomal translocation does result in a gene fusion or gene rearrangement, see the **Gene Fusion** section for guidance.
 >
 > This section demonstrates data entry for a simple structural abnormality. See the Troubleshooting guide for information on how to enter more complex cases.
 
+a. Select **Structural Abnormality** in the **Abnormality Type** field.
 
+b. Open the drop-down list in the **Abnormality** field and select *iAMP21* or *Other - Structural Abnormality* as appropriate.
+
+c. Select the technique(s) used to detect the abnormality. This information will be found in the case report. Remember to include **FISH** if the results suggest the structural abnormality (e.g. multiple gains of RUNX1 that suggest iAMP21) and **Cytogenetics** if a karyotype is reported that shows the abnormality. 
+
+d. In **Other Abnormality Type**, select the specific type of structural abnormality. This information will be found in the case report. Terminology used in case reports may vary; see the Troubleshooting section for guidance.
+
+e. Complete the **Chromosomes**, **Chromosome Arm**, **Defining Copy Number State** and **ISCN like description** fields if applicable. 
+
+f. Select the affected gene(s) from drop-down list if specified.
+
+g. Complete the **Variant Frequency** field. This may be referred to in the case report as VAF or Variant Allele Frequency.
+
+h. Enter any clinically relevant information into the **Notes** field.
+
+i. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 
 ![Screenshot of chromosomal translocation](screenshots/patient-abnormality-structural-translocation.png)
