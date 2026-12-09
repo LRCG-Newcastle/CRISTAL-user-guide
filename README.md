@@ -470,6 +470,11 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 
 ### MEASUREMENTS TAB
 
+> **TAB OVERVIEW**
+>
+> 
+![Screenshot of Techniques tab - no data](screenshots/techniques-tab-overview.png)
+
 -------------------------------------------------------------
 
 ### EVENTS TAB
