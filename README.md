@@ -452,7 +452,7 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 
 ###### ALL Genes
 
-![Screenshot of table showing ALL genes](Screenshots/patient-abnormality-ALL-gene-table.png)
+![Screenshot of table showing ALL genes](screenshots/patient-abnormality-ALL-gene-table.png)
 
 [Return to top of section](#add-and-edit-genetic-data)
 
