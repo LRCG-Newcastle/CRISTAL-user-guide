@@ -308,7 +308,7 @@ b. Open the drop-down list in the **Abnormality** field and select the appropria
 >
 > For guidance on entering trisomy 21 in relation to Downs patients, see the Troubleshooting guide.
 
-c. Select all techniques used to detect the abnormality. Remember to include **FISH** if the results suggest gains or losses of chromosomes and **Cytogenetics** if a karyotype is reported that shows gains or losses.
+c. Select all techniques used to detect the abnormality. Remember to include **FISH** if the results suggest gains or deletions (whole or partial) of chromosomes and **Cytogenetics** if a karyotype is reported that shows gains or deletions.
 
 d. Select the correct subtype in the **CNA Type** field. This information can be found in the case report. (Further information on the CNA types - deletion (monoallelic and biallelic), duplication, gain, amplification, loss of heterozygosity, isochromosome and loss - can be found in the Glossary.)
 
@@ -359,7 +359,7 @@ h. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 ##### *PLOIDY SHIFT*
 
-> This section describes the process for entering data for cases with gains or losses of multiple chromosomes. If between one and four chromosomes have been gained or lost, do not use **Ploidy shift**; instead enter each one as a separate gain or loss. See the **Copy Number Alteration** section for details on how to enter gains or losses of single chromosomes.
+> This section describes the process for entering data for cases with whole gains or losses of multiple chromosomes. If between one and four chromosomes have been gained or lost, do not use **Ploidy shift**; instead enter each one as a separate gain or loss. See the **Copy Number Alteration** section for details on how to enter gains or losses of single chromosomes.
 >
 > Ploidy shift is a change from the expected number of 46 chromosomes. Select **Ploidy shift** if the reported number of chromosomes fits into one of the following categories:
 >
