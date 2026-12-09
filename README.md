@@ -395,9 +395,9 @@ g. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 ##### *STRUCTURAL ABNORMALITY*
 
-> This category includes complex rearrangements such as *chromothripsis*, *chromoanasynthesis* and *chromoplexy* (involving multiple breakpoints on a single chromosome), as well as simple rearrangements such as *intrachromosomal rearrangement* (involving a single breakpoint on one chromosome) and *chromosomal translocation* (involving 2 (or sometimes 3) breakpoints that doesn't result in a gene fusion.
+> This category includes complex rearrangements such as *chromothripsis*, *chromoanasynthesis* and *chromoplexy* (involving multiple breakpoints on a single chromosome), as well as simple rearrangements such as *intrachromosomal rearrangement* (involving a single breakpoint on one chromosome) and *chromosomal translocation* (involving 2 (or sometimes 3) breakpoints).
 >
-> For cases in which a chromosomal translocation does result in a gene fusion or gene rearrangement, see the **Gene Fusion** section for guidance.
+> **Note:** for cases in which a chromosomal translocation results in a gene fusion or gene rearrangement (e.g. the t(12;21) that results in *ETV6::RUNX1*), **Gene Fusion** should be selected as the abnormality type.
 >
 > This section demonstrates data entry for a simple structural abnormality. See the Troubleshooting guide for information on how to enter more complex cases.
 
