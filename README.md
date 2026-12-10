@@ -492,11 +492,11 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
     - For **DNA Sequencing**, complete the **Panel Type** field with the panel listed in the case report; complete the **Target Genes** field only if specified in the report - this will usually be specified in the case of *TPMT* and *NUDT15* panels.
     - For **FISH**, [what?]
 
-See also the **Resources** section for a list of commonly used sequencing platforms and gene panels.
+  See also the **Resources** section for a list of commonly used sequencing platforms and gene panels.
 
-8. Enter any clinically relevant information into the **Notes** field.
+4. Enter any clinically relevant information into the **Notes** field.
 
-9. Click **OK** to save or **Cancel** to close the dialog box without saving.
+5. Click **OK** to save or **Cancel** to close the dialog box without saving.
 
 
 ![Screenshot of Techniques tab - no data](screenshots/techniques-tab-overview.png)
