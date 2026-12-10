@@ -462,7 +462,42 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 
 > **TAB OVERVIEW**
 >
+> This tab is where data on the genetic tests used by diagnostic labs is entered. The techniques used on ALL tissue samples are FISH, SNP array, WGS, DNA sequencing, RNA fusion panel and cytogenetics (karyotyping).
 > 
+> **Note:** Not all labs perform all of these tests:
+>  - labs in Scotland do not carry out WGS
+>  - many labs no longer do karyotyping
+>  - some labs do not use SNP array for T-ALL cases
+>
+> When the details of the patient's tissue sample(s) are entered on the **SAMPLES** tab, the 6 techniques are automatically added to the **TECHNIQUES** tab with the **Result Type** set to *Unknown*.
+>
+> When the patient's genetic data has been added to the **GENETICS** tab with the **Technique** field completed for each abnormality, the **Result Type** field for each technique on the **TECHNIQUES** tab is automatically changed to the appropriate result.
+>
+> If a case report indicates that results from a specified test are pending [where should this information be entered?]
+>
+> **Note:** The following instructions assume that the **GENETICS** tab has been completed first.
+
+1. In the data grid, review the results in the **Additional Data** column to check that the result for each technique tallies with the data entered on the **GENETICS** tab.
+
+2. For each technique that has not been reported, the result must be changed from *Unknown* to *Not Done*. Click on the pencil icon on the right of the appropriate row to open the **Add Patient Test Result** dialogue box, open the drop-down list in the **Result Type** field and select *Not Done*.
+
+> **Note:** Whole genome sequencing is carried out some time after the initial diagnosis. If a case report does not include WGS results, leave the result as *Unknown* until either results are received or the lab has confirmed the test was not done. As noted above, labs in Scotland do not do WGS.
+
+3. For each technique that has has been used, some additional data should be entered. Click on the pencil icon to open the **Add Patient Test Result** dialogue box, check that the **Sample details** and **Centre** fields are correct, then complete the test-specific fields as follows:
+
+    - For the **Cytogenetics** technique, complete the karyotype field if included in the report.
+    - For **WGS**, the **WGS Type** is WGS.
+    - For **SNP Array**, complete the **Array Type** with the method listed in the case report; complete the **Array Karyotype** field is one has been reported.
+    -  For **RNA fusion panel**, complete the **Panel Type** field with the panel listed in the case report; complete the **Target Genes** field only if this information is specified in the report. (Do not list all of the genes included in the panel.)
+  -  For **DNA Sequencing**, complete the **Panel Type** field with the panel listed in the case report; complete the **Target Genes** field only if specified in the report - this will usually be specified in the case of *TPMT* and *NUDT15* panels.
+  -  For **FISH**, 
+
+See also the **Resources** section for a list of commonly used sequencing platforms and gene panels.
+
+8. Enter any clinically relevant information into the **Notes** field.
+
+9. Click **OK** to save or **Cancel** to close the dialog box without saving.
+
 
 ![Screenshot of Techniques tab - no data](screenshots/techniques-tab-overview.png)
 
