@@ -583,6 +583,15 @@ The case report will include details of the affected gene, the location, the nuc
 
 Techniques used to detect genetic variants or mutations include DNA sequencing and whole genome sequencing. 
 
+### Cristal categories, genetic abnormalities, techniques
+
+| Cristal category ('Abnormality Type')       | Abnormality                                                                                                                                                                                                                                                              | SNP array | WGS | DNA sequencing | RNA fusion panel | Cytogenetics | FISH | PCR | Other |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | --- | -------------- | ---------------- | ------------ | ---- | --- | ----- |
+| Gene Fusion            | specific gene fusion<br>specific gene rearrangement<br>Other - gene fusion                                                                                                                                                                                               |           | \*  |                | \*               | \*           | \*   |     |       |
+| Copy Number Alteration | Deletion/loss (bi-/mono-allelic)<br>Gain<br>Loss of heterozygosity<br>Duplication<br>Amplification<br>Isochromosome                                                                                                                                                      | \*        | \*  |                |                  | \*           | \*   |     |       |
+| Mutation               | specific mutation<br>Other - gene mutation                                                                                                                                                                                                                               |           | \*  | \*             |                  |              |      |     |       |
+| Ploidy Shift           | High hyperdiploid<br>Low hypodiploid<br>Near haploid<br>Other - aneuploidy                                                                                                                                                                                               | \*        | \*  |                |                  | \*           | \*   |     |       |
+| Structural Abnormality | iAMP21<br>Other - structural abnormality:<br> - chromothripsis<br> - chromoanasynthesis<br> - chromsomal translocation<br> - dicentric chromosome<br> - chromoplexy<br> - intrachromosomal rearrangement<br> - ring chromosome<br> - double minutes (DM)<br> - inversion |           | \*  |                |                  | \*           | \*   |     |       |
 
 ### ALL genes
 
