@@ -484,6 +484,8 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 >
 > If a case report indicates that results from a specified test are pending [where should this information be entered?]
 >
+> For an overview of the techniques commonly used to detect genetic abnormalities in ALL case reports, see the [table](#Cristal-categories-genetic-abnormalities-techniques) in the Resources section.
+>
 > **Note:** The following instructions assume that the **GENETICS** tab has been completed first.
 
 1. In the data grid, review the results in the **Additional Data** column to check that the result for each technique tallies with the data entered on the **GENETICS** tab.
