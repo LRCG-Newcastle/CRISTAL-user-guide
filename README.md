@@ -544,7 +544,7 @@ The following sections give a (very) basic outline of genetics concepts relevant
 
 Cytogenetics is the study of chromosomes. Commonly found chromosomal abnormalities in ALL are aneuploidy (variation from the expected number of 46 chromosomes) and structural abnormalities such as translocations. 
 
-Techniques used to investigate and diagnose chromosomal abnormalities are **karyotyping**, **FISH**, **whole genome sequencing**.
+Techniques used to investigate and diagnose chromosomal abnormalities are **karyotyping**, **FISH**, **SNP**, **WGS**.
 
 Relevant categories in Cristal for entering data relating to chromosomal abnormalities are:
 
