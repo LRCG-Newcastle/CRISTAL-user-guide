@@ -471,7 +471,7 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 
 > **TAB OVERVIEW**
 >
-> This tab is where data on the genetic tests used by diagnostic labs is entered. The techniques used on ALL tissue samples are FISH, SNP array, WGS, DNA sequencing, RNA fusion panel and cytogenetics (karyotyping).
+> This tab is where data on the genetic tests used by diagnostic labs is entered. The techniques used on ALL tissue samples are FISH, SNP array, WGS, DNA sequencing, RNA fusion panel and cytogenetics (karyotyping). See the [table](#Cristal-categories-genetic-abnormalities-techniques) in the Resources section for an overview of which techniques are used to detect which abnormality types.
 > 
 > **Note:** Not all labs perform all of these tests:
 >  - labs in Scotland do not carry out WGS
@@ -483,8 +483,6 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 > When the patient's genetic data has been added to the **GENETICS** tab with the **Technique** field completed for each abnormality, the **Result Type** field for each technique on the **TECHNIQUES** tab is automatically changed to the appropriate result.
 >
 > If a case report indicates that results from a specified test are pending [where should this information be entered?]
->
-> For an overview of the techniques commonly used to detect genetic abnormalities in ALL case reports, see the [table](#Cristal-categories-genetic-abnormalities-techniques) in the Resources section.
 >
 > **Note:** The following instructions assume that the **GENETICS** tab has been completed first.
 
