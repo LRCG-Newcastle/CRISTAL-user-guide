@@ -535,7 +535,20 @@ e. Click **OK** to save or **Cancel** to close the dialogue box without saving.
 
 #### Reference materials for use with CRISTAL data entry guide
 
-### Complete novice's guide to (cyto)genetics
+The following sections give a (very) basic outline of genetics concepts relevant to ALL and terminology found in diagnostic case reports, with guidance on how to enter complex cases in Cristal.
+
+
+### Very basic guide to genetics terminology
+
+*CYTOGENETICS*
+
+Cytogenetics is the study of chromosomes. Commonly found chromosomal abnormalities in ALL are aneuploidy (variation from the expected number of 46 chromosomes) and structural abnormalities such as translocations. 
+
+Techniques used to investigate and diagnose chromosomal abnormalities are **karyotyping**, **FISH**, **whole genome sequencing**.
+
+Relevant categories in Cristal for entering data relating to chromosomal abnormalities are:
+
+INSERT TABLE 
 
 *COPY NUMBER ALTERATION*
 
