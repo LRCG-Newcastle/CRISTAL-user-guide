@@ -214,7 +214,7 @@ The **Code Group** data grid shows which code groups the patient record is assoc
 >  - Ploidy Shift
 >  - Structural Abnormality
 >
-> For an overview of the Cristal categories for each abnormality type and the techniques commonly used to detect them, see the table in the Resources section.
+> For an overview of the Cristal categories for each abnormality type and the techniques commonly used to detect them, see the [table](#Cristal-categories-genetic abnormalities-techniques) in the Resources section.
 >
 > The following subsections outline the basic process for entering each type and include screenshots of example data entry to illustrate.
 > 
