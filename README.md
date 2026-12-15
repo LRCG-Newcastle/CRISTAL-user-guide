@@ -206,11 +206,20 @@ The **Code Group** data grid shows which code groups the patient record is assoc
 
 #### ADD AND EDIT GENETIC DATA
 
-> The process for adding a Patient Abnormality varies according to type of abnormality. The following subsections outline the basic process for entering each type and include screenshots of example data entry to illustrate. 
+> The process for adding a genetic abnormality to the patient record varies according to type of abnormality. Cristal uses the following overarching categories for the various types of genetic abnormality:
+>
+>  - Gene Fusion
+>  - Copy Number Alteration
+>  - Mutation
+>  - Ploidy Shift
+>  - Structural Abnormality
+>
+> For an overview of the Cristal categories for each abnormality type and the techniques commonly used to detect them, see the table in the Resources section.
+>
+> The following subsections outline the basic process for entering each type and include screenshots of example data entry to illustrate.
 > 
 > The guidance uses examples of basic cases; if the data to be entered do not appear to fit these examples, and for guidance on terminology used in case reports, see the Troubleshooting section.
->
-> Definitions of the terms used can be found in the [Glossary](#glossary).
+ 
  
 
 1. To edit an existing abnormality record, click on the pencil icon on the right of the row.
